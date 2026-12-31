@@ -526,7 +526,7 @@ pre:hover > .expand-button {
 <blockquote>
 <p><strong>주의</strong> 이 부분의 숫자는 모두 시뮬레이션 결과입니다. 실제 차량 데이터로 검증하지 않았습니다. 코드는 <a href="https://github.com/geniecodelab/v2x-misbehavior-research/tree/main/trust_fusion" class="external">trust_fusion<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>에 있습니다.</p>
 </blockquote>
-<p><img src=".././images/vids/predict.gif" alt="앞으로 밀기(미래 위치) 위조 장면"/></p>
+<p><video src=".././images/vids/v2x_predict.mp4" poster=".././images/vids/v2x_predict.jpg" aria-label="앞으로 밀기(미래 위치) 위조 장면: 내 차 뒤쪽 위에서 본 3D 화면. 대응이 없으면 충돌한다" autoplay muted loop playsinline controls preload="metadata"></video></p>
 <h3 id="기존-ids와-바꾼-것">기존 IDS와 바꾼 것<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#기존-ids와-바꾼-것" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
 <p>팀 IDS는 V2X 메시지와 자차 카메라를 섞어 판단하는 구조였지만, 센서 파트가 구현되지 않아 실제로 쓸 수 있는 정보는 <strong>V2V로 받는 것뿐</strong>이었습니다. 그래서 이 IDS를 <strong>새로 만들지 않고 논문을 검증하는 실험대로</strong> 썼습니다.</p>
 <ul>
@@ -703,11 +703,11 @@ pre:hover > .expand-button {
 <li>한 번에 하나씩만 바꿨고, 여러 계수의 조합과 string stability는 확인하지 않았습니다.</li>
 </ul>
 <h3 id="공격별-장면">공격별 장면<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#공격별-장면" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
-<p>세 줄은 위에서부터 대응 없음 / 기본 V2V IDS / 논문 3편 적용입니다. 파란 차가 내 차, 검은 차가 실제 앞차, 주황 점선 상자가 V2X가 말한 앞차 위치이고, 빨간 차는 충돌입니다. 센서가 없으니 V2X를 끊은 뒤에는 감속하며 물러서는 것밖에 없습니다.</p>
-<p><img src=".././images/vids/ghost.gif" alt="유령 차량"/></p>
-<p><img src=".././images/vids/cpo.gif" alt="위치 고정 오프셋"/></p>
-<p><img src=".././images/vids/speed.gif" alt="속도 위조"/></p>
-<p><img src=".././images/vids/drift.gif" alt="위치 서서히 밀기"/></p>
+<p>내 차 뒤쪽 위에서 내려다본 3D 화면입니다. 왼쪽부터 대응 없음 / 기본 V2V IDS / 논문 3편 적용이고, 세 화면은 같은 순간입니다. 파란 차가 내 차, 흰 차가 실제 앞차입니다. 빨간 점선 상자와 반투명 차는 V2X 메시지가 "나 여기 있어"라고 주장하는 위치입니다. 차의 위치와 속도는 시뮬레이션 값을 그대로 썼고, 도로와 건물은 꾸밈입니다. 센서가 없으니 V2X를 끊은 뒤에는 감속하며 물러서는 것밖에 없습니다.</p>
+<p><video src=".././images/vids/v2x_ghost.mp4" poster=".././images/vids/v2x_ghost.jpg" aria-label="유령 차량: 없는 차가 앞에 있다고 주장하는 3D 장면" autoplay muted loop playsinline controls preload="metadata"></video></p>
+<p><video src=".././images/vids/v2x_cpo.mp4" poster=".././images/vids/v2x_cpo.jpg" aria-label="위치 고정 오프셋: 앞차가 실제와 다른 곳에 있다고 주장하는 3D 장면" autoplay muted loop playsinline controls preload="metadata"></video></p>
+<p><video src=".././images/vids/v2x_speed.mp4" poster=".././images/vids/v2x_speed.jpg" aria-label="속도 위조: 위치는 진짜이고 속도만 부풀린 3D 장면" autoplay muted loop playsinline controls preload="metadata"></video></p>
+<p><video src=".././images/vids/v2x_drift.mp4" poster=".././images/vids/v2x_drift.jpg" aria-label="위치 서서히 밀기: 주장 위치가 조금씩 멀어지는 3D 장면" autoplay muted loop playsinline controls preload="metadata"></video></p>
 <h2 id="엔지니어링">엔지니어링<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#엔지니어링" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
 <ul>
 <li><strong>데이터 누수 발견.</strong> 첫 학습에서 성능이 의심스럽게 높게 나왔고, 변수 중요도를 확인하니 <code>distance_to_road_edge</code>가 중요도의 약 29%를 차지했습니다. 이 필드는 공격 데이터에만 값이 있고 정상 데이터에서는 0이었습니다. 필드를 제거하고 모델을 다시 학습했고, 이 필드가 다시 들어오지 못하게 막는 테스트를 추가했습니다.</li>
