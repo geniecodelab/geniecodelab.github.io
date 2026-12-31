@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" dir="ltr"><head><title>H10 보행 보조 로봇 · 한쪽 다리 보조 제어</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto Sans KR:wght@400;700&amp;family=Noto Sans KR:ital,wght@0,400;0,600;1,400;1,600&amp;family=JetBrains Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="HONG SEOKJIN"/><meta property="og:title" content="H10 보행 보조 로봇 · 한쪽 다리 보조 제어"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="H10 보행 보조 로봇 · 한쪽 다리 보조 제어"/><meta name="twitter:description" content="시판 보행 보조 로봇 H10에 왼다리만 보조하는 제어를 넣고, 모래주머니로 만든 비대칭 보행에서 효과를 측정한 프로젝트"/><meta property="og:description" content="시판 보행 보조 로봇 H10에 왼다리만 보조하는 제어를 넣고, 모래주머니로 만든 비대칭 보행에서 효과를 측정한 프로젝트"/><meta property="og:image:alt" content="시판 보행 보조 로봇 H10에 왼다리만 보조하는 제어를 넣고, 모래주머니로 만든 비대칭 보행에서 효과를 측정한 프로젝트"/><meta property="og:image" content="https://geniecodelab.github.io/static/og-image.png"/><meta property="og:image:url" content="https://geniecodelab.github.io/static/og-image.png"/><meta name="twitter:image" content="https://geniecodelab.github.io/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="geniecodelab.github.io"/><meta property="og:url" content="https://geniecodelab.github.io/projects/h10-gait"/><meta property="twitter:url" content="https://geniecodelab.github.io/projects/h10-gait"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="시판 보행 보조 로봇 H10에 왼다리만 보조하는 제어를 넣고, 모래주머니로 만든 비대칭 보행에서 효과를 측정한 프로젝트"/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+<html lang="ko" dir="ltr"><head><title>H10 보행 보조 로봇 · 한쪽 다리 보조 제어</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto Sans KR:wght@400;700&amp;family=Noto Sans KR:ital,wght@0,400;0,600;1,400;1,600&amp;family=JetBrains Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="HONG SEOKJIN"/><meta property="og:title" content="H10 보행 보조 로봇 · 한쪽 다리 보조 제어"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="H10 보행 보조 로봇 · 한쪽 다리 보조 제어"/><meta name="twitter:description" content="한쪽 다리가 덜 나가는 보행은 저항보다 보조로, 얼마나 세게 도와야 정상에 가까워지는지를 모사 실험과 선행 연구로 따져 본 프로젝트"/><meta property="og:description" content="한쪽 다리가 덜 나가는 보행은 저항보다 보조로, 얼마나 세게 도와야 정상에 가까워지는지를 모사 실험과 선행 연구로 따져 본 프로젝트"/><meta property="og:image:alt" content="한쪽 다리가 덜 나가는 보행은 저항보다 보조로, 얼마나 세게 도와야 정상에 가까워지는지를 모사 실험과 선행 연구로 따져 본 프로젝트"/><meta property="og:image" content="https://geniecodelab.github.io/static/og-image.png"/><meta property="og:image:url" content="https://geniecodelab.github.io/static/og-image.png"/><meta name="twitter:image" content="https://geniecodelab.github.io/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="geniecodelab.github.io"/><meta property="og:url" content="https://geniecodelab.github.io/projects/h10-gait"/><meta property="twitter:url" content="https://geniecodelab.github.io/projects/h10-gait"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="한쪽 다리가 덜 나가는 보행은 저항보다 보조로, 얼마나 세게 도와야 정상에 가까워지는지를 모사 실험과 선행 연구로 따져 본 프로젝트"/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
   position: absolute;
   display: flex;
   float: right;
@@ -117,71 +117,148 @@ pre:hover > .expand-button {
   font-size: 14px;
 }
 /*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvY2xhdWRlL3NpdGUvcXVhcnR6L2NvbXBvbmVudHMvc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBhZGRpbmc6IDJyZW07XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://geniecodelab.github.io/index.xml"/></head><body data-slug="projects/h10-gait"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">HONG SEOKJIN</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>검색</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="검색어를 입력하세요" placeholder="검색어를 입력하세요"/><div class="search-layout" data-preview="true"></div></div></div></div></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>탐색기</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-3" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../projects/">projects</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>H10 보행 보조 로봇 · 한쪽 다리 보조 제어</a></div></nav><h1 class="article-title">H10 보행 보조 로봇 · 한쪽 다리 보조 제어</h1><ul class="tags"><li><a href="../tags/robotics" class="internal tag-link">robotics</a></li><li><a href="../tags/embedded" class="internal tag-link">embedded</a></li><li><a href="../tags/wearable" class="internal tag-link">wearable</a></li></ul></div></div><article class="popover-hint"><blockquote>
-<p><strong>한 줄 요약</strong> 6 kg을 단 왼발은 101걸음 중 31걸음만 오른발을 앞질렀습니다. 보조를 켜자 69걸음 모두 앞질렀습니다.<br/>
-<strong>기간</strong> 2026.11<br/>
+<p><strong>주장</strong> 편마비처럼 한쪽 다리가 덜 나갈 때, 걷는 동안 좌우를 맞추려면 저항보다 <strong>그 다리를 직접 보조</strong>하는 편이 맞습니다. 모래주머니 모사에서는 <strong>3 kg에 6 Nm이면 정상에 가까웠고, 6 kg에는 10 Nm으로도 균형은 맞았지만 걸음 크기가 정상의 83%에 그쳤습니다.</strong></p>
+</blockquote>
+<p><img alt="6 kg에서 보조를 끄면 왼발이 거의 앞지르지 못하고, 켜면 매 걸음 앞지른다" src=".././images/h10_walk.gif" /></p>
+<p>이 주장이 맞으려면 일곱 가지 질문에 답할 수 있어야 합니다.</p>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>질문</th>
+<th>짧은 답</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#1-환자-없이-어떻게-확인했나" class="internal alias">1. 환자 없이 어떻게 확인했나?</a></td>
+<td>왼 발목에 3 kg, 6 kg을 달아 모사</td>
+<td>실측, 선행 연구</td>
+</tr>
+<tr>
+<td><a href="#2-왜-저항이-아니라-보조인가" class="internal alias">2. 왜 저항이 아니라 보조인가?</a></td>
+<td>걷는 동안 좌우를 맞춘 쪽이 보조</td>
+<td>선행 연구</td>
+</tr>
+<tr>
+<td><a href="#3-정상-걸음의-기준은-무엇인가" class="internal alias">3. 정상 걸음의 기준은?</a></td>
+<td>좌우가 비슷하고, 크기도 충분할 것</td>
+<td>본인 정상 보행</td>
+</tr>
+<tr>
+<td><a href="#4-언제-밀어야-하나" class="internal alias">4. 언제 밀어야 하나?</a></td>
+<td>두 다리가 가장 벌어지기 직전</td>
+<td>실측</td>
+</tr>
+<tr>
+<td><a href="#5-얼마나-세게-밀어야-하나" class="internal alias">5. 얼마나 세게?</a></td>
+<td>3 kg은 6 Nm, 6 kg은 10 Nm보다 더</td>
+<td>실측</td>
+</tr>
+<tr>
+<td><a href="#6-정말-보조-덕분인가" class="internal alias">6. 정말 보조 덕분인가?</a></td>
+<td>걷는 속도를 보정해도 유지</td>
+<td>실측</td>
+</tr>
+<tr>
+<td><a href="#7-부작용은-없나" class="internal alias">7. 부작용은?</a></td>
+<td>세 가지 확인, 두 가지는 미확인</td>
+<td>실측, 선행 연구</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>기간</strong> 2026.11<br/>
 <strong>형태</strong> 수업 팀 과제(2조) · 이 페이지의 기획, 구현, 실험, 분석은 모두 단독 수행<br/>
 <strong>구현 방식</strong> 펌웨어는 AI 코딩 도구로 작성하고, 실제 로그로 동작을 검증<br/>
 <strong>스택</strong> C · STM32H743 (STM32CubeIDE) · Python<br/>
 <strong>코드</strong> <a href="https://github.com/geniecodelab/h10-gait-asymmetry" class="external">github.com/geniecodelab/h10-gait-asymmetry<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
 </blockquote>
-<p><img alt="6 kg에서 보조를 끄면 왼발이 거의 앞지르지 못하고, 켜면 매 걸음 앞지른다" src=".././images/h10_walk.gif" /></p>
+<h2 id="1-환자-없이-어떻게-확인했나">1. 환자 없이 어떻게 확인했나<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-환자-없이-어떻게-확인했나" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>편마비란</strong> 뇌졸중 등으로 몸 한쪽에 힘이 잘 들어가지 않는 상태입니다. 흔한 형태에서는 마비된 다리가 덜 나가고, 덜 굽혀지고, 발끝이 끌립니다.</p>
+<p><img alt="정상 보행은 두 다리가 번갈아 앞지르고, 편마비 보행은 왼발이 앞지르지 못하고 발끝이 끌린다" src=".././images/h10_gait_compare.gif" /></p>
+<p><strong>환자를 직접 모실 수 없어 모래주머니로 모사했습니다.</strong> 건강한 사람의 한쪽 발목에 무게를 다는 것은 비대칭 보행을 만들 때 여러 연구가 써 온 방법이고, 무거울수록 비대칭이 커집니다 <a href="#참고-문헌" class="internal alias">[8]</a>. 저는 제 왼 발목에 3 kg 모래주머니를 0개, 1개, 2개 달았습니다.</p>
+<p><img alt="H10 착용 위치와 모래주머니 조건" src=".././images/h10_setup.png" /></p>
+<p>H10은 엔젤로보틱스의 고관절 보조 웨어러블 로봇(엔젤슈트 H10)입니다. 하네스처럼 입고, 좌우 모터가 다리를 앞뒤로 움직이는 힘을 보탭니다. 로봇은 기성품이고, 저는 확장보드에 왼다리만 보조하는 제어를 넣었습니다.</p>
+<p><strong>의도한 비대칭이 만들어졌는지 확인했습니다.</strong> 두 허벅지 사이 각도로 어느 발이 얼마나 앞서는지 쟀습니다.</p>
 <div class="table-container"><table>
 <thead>
 <tr>
-<th>6 kg 조건</th>
 <th>보조 OFF</th>
-<th>보조 ON</th>
-<th>정상 (0 kg)</th>
+<th>왼발이 앞설 때</th>
+<th>오른발이 앞설 때</th>
+<th>왼발이 앞지른 걸음</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>왼발이 오른발을 앞지른 걸음</td>
-<td>31 / 101</td>
-<td><strong>69 / 69</strong></td>
+<td>0 kg (정상)</td>
+<td>39°</td>
+<td>37°</td>
 <td>84 / 84</td>
 </tr>
 <tr>
-<td>걷는 동안 왼발이 앞에 있던 시간</td>
-<td>6%</td>
-<td><strong>56%</strong></td>
-<td>51%</td>
+<td>3 kg</td>
+<td>19°</td>
+<td>42°</td>
+<td>46 / 46</td>
 </tr>
 <tr>
-<td>왼발이 가장 앞섰을 때 두 허벅지 사이 각도</td>
+<td>6 kg</td>
 <td>−3°</td>
-<td><strong>35°</strong></td>
-<td>39°</td>
+<td>41°</td>
+<td>31 / 101</td>
 </tr>
 </tbody>
 </table></div>
-<p>앞뒤는 발 위치가 아니라 두 허벅지의 각도로 판단했습니다. 참가자는 1명(본인)입니다.</p>
-<h2 id="H10은-어떤-장비인가">H10은 어떤 장비인가<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#H10은-어떤-장비인가" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>H10은 엔젤로보틱스의 고관절 보조 웨어러블 로봇(엔젤슈트 H10)입니다. 하네스처럼 입고, 좌우 모터가 다리를 앞뒤로 움직이는 힘을 보탭니다.</p>
-<p>로봇은 기성품입니다. 저는 확장보드(STM32H743)에 <strong>왼다리만 보조하는 제어</strong>를 넣고, 그 효과를 측정했습니다.</p>
-<p><img alt="H10 착용 위치와 모래주머니 조건" src=".././images/h10_setup.png" /></p>
-<h2 id="풀려던-문제">풀려던 문제<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#풀려던-문제" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p><img alt="정상 보행은 두 다리가 번갈아 앞지르고, 편마비 보행은 왼발이 앞지르지 못하고 발끝이 끌린다" src=".././images/h10_gait_compare.gif" /></p>
-<p>뇌졸중 뒤 편마비가 오면 한쪽 다리에 힘을 쓰기 어려워, 그 다리를 뒤에 끌며 걷습니다. 제어를 만들기 전에 세 가지를 먼저 정했습니다.</p>
-<ol>
-<li><strong>바로잡는 게 맞나?</strong> 끄는 보행은 버티기 위한 동작이지만, 그대로 두면 마비 다리를 점점 덜 쓰게 됩니다(학습된 비사용) <a href="#참고-문헌" class="internal alias">[2]</a>. 로봇 보조 훈련이 혼자 걷게 될 가능성을 높인다는 메타분석도 있어 <a href="#참고-문헌" class="internal alias">[1]</a>, 바로잡는 쪽을 택했습니다.</li>
-<li><strong>어느 다리를, 어떻게 도울까?</strong> 마비 다리만 보조했을 때 두 다리가 하는 일의 대칭이 좋아졌다는 연구를 근거로 <a href="#참고-문헌" class="internal alias">[3]</a>, 마비 다리를 직접 보조하기로 했습니다. 이후 찾아본 보조와 저항의 비교 연구에서도, 힘을 주는 동안 좌우 보폭 차이를 줄인 쪽은 보조였습니다 <a href="#참고-문헌" class="internal alias">[5]</a>.</li>
-<li><strong>발이 끌려 넘어지면?</strong> 발끝을 드는 일은 발목 장비의 영역이라 <a href="#참고-문헌" class="internal alias">[4]</a> H10으로는 풀 수 없습니다. 한계로 남기고, 허벅지가 35° 또는 250°/s를 넘으면 보조를 멈추게 했습니다.</li>
-</ol>
+<p>3 kg은 "덜 나가는" 단계, 6 kg은 "거의 앞지르지 못하는" 단계입니다. <strong>다만 이 두 단계는 임상의 중증도 등급이 아닙니다.</strong> 무게를 환자의 평가 점수와 맞춘 것이 아니라, 비대칭이 다른 두 상황을 만든 것입니다.</p>
+<h2 id="2-왜-저항이-아니라-보조인가">2. 왜 저항이 아니라 보조인가<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-왜-저항이-아니라-보조인가" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>먼저, 바로잡는 게 맞을까요?</strong> 끄는 보행은 버티기 위한 동작이지만, 그대로 두면 마비 다리를 점점 덜 쓰게 됩니다 <a href="#참고-문헌" class="internal alias">[2]</a>. 로봇으로 보행을 보조하며 훈련하면 혼자 걷게 될 가능성이 높아진다는 메타분석도 있어 <a href="#참고-문헌" class="internal alias">[1]</a>, 바로잡는 쪽을 택했습니다.</p>
+<p><strong>그럼 어떻게 맞출까요?</strong> 방법은 두 가지입니다. 덜 나가는 다리를 밀어 주거나(보조), 반대로 힘을 걸어 더 애쓰게 하는 것(저항)입니다. 두 방법을 같은 환자들에게서 비교한 연구가 있습니다 <a href="#참고-문헌" class="internal alias">[5]</a>.</p>
 <p><img alt="마비 다리에 보조를 주면 힘을 주는 동안 좌우 보폭 차이가 8 cm에서 3 cm로 줄고, 저항을 주면 17 cm에서 23 cm로 벌어졌다가 힘을 뺀 직후 15 cm가 된다" src=".././images/h10_assist_vs_resist.gif" /></p>
-<p>보조는 힘을 주는 동안 바로 효과가 나지만, 빼면 돌아옵니다. 저항은 주는 동안 차이를 벌리지만, 뺀 직후에는 잠시 줄입니다 <a href="#참고-문헌" class="internal alias">[5]</a>. H10은 걷는 동안 입고 도움을 받는 장비라서 보조가 목적에 맞습니다.</p>
-<p>저항이 나쁜 방법이라는 뜻은 아닙니다. 6주 훈련에서는 두 방식의 보행 속도 향상에 유의한 차이가 없었고 <a href="#참고-문헌" class="internal alias">[6]</a>, 정상 다리에 저항을 줘 대칭이 좋아진 연구도 있습니다 <a href="#참고-문헌" class="internal alias">[7]</a>. 훈련이 목적이라면 답이 달라질 수 있습니다.</p>
-<p><strong>가설:</strong> 마비 다리가 가장 뒤로 간 순간에 앞으로 밀어 주면, 좌우 대칭이 돌아올 것이다.</p>
-<h2 id="처음-방식은-실패했다">처음 방식은 실패했다<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#처음-방식은-실패했다" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>처음에는 왼 허벅지의 각도와 각속도로 "지금 걸음의 몇 %인가"(보행 위상)를 추정하고, 50~78% 구간에서 토크를 줬습니다. 그런데 한 걸음 안에서 보조가 켜졌다 꺼졌고, 위상을 정하지 못한 걸음은 보조가 통째로 빠졌습니다.</p>
+<ul>
+<li><strong>보조:</strong> 힘을 주는 동안 바로 좌우가 가까워지지만, 빼면 돌아옵니다.</li>
+<li><strong>저항:</strong> 주는 동안 더 벌어지지만, 뺀 직후에는 잠시 나아집니다.</li>
+</ul>
+<p>H10은 <strong>걷는 동안 입고 도움을 받는 장비</strong>라서 보조가 목적에 맞습니다. 고관절 로봇 연구에서도 마비 다리만 보조했을 때 두 다리가 하는 일의 대칭이 좋아졌습니다 <a href="#참고-문헌" class="internal alias">[3]</a>.</p>
+<p><strong>저항이 나쁘다는 뜻은 아닙니다.</strong> 6주 훈련에서는 두 방식의 보행 속도 향상에 유의한 차이가 없었고 <a href="#참고-문헌" class="internal alias">[6]</a>, 정상 다리에 저항을 줘 대칭이 좋아진 연구도 있습니다 <a href="#참고-문헌" class="internal alias">[7]</a>. 훈련이 목적이라면 답이 달라질 수 있습니다.</p>
+<p>설계할 때 근거로 삼은 것은 <a href="#참고-문헌" class="internal alias">[3]</a>이고, 저항과 비교한 연구 <a href="#참고-문헌" class="internal alias">[5]</a><a href="#참고-문헌" class="internal alias">[6]</a><a href="#참고-문헌" class="internal alias">[7]</a>은 이후에 찾아 확인했습니다.</p>
+<h2 id="3-정상-걸음의-기준은-무엇인가">3. 정상 걸음의 기준은 무엇인가<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-정상-걸음의-기준은-무엇인가" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>좌우가 맞는 것만으로는 부족합니다. 둘 다 작게 걸어도 대칭이기 때문입니다. 그래서 두 조건을 함께 봅니다.</p>
+<p><img alt="좌우가 비슷하고 크기도 충분해야 정상 걸음으로 볼 수 있다" src=".././images/h10_goal.gif" /></p>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>조건</th>
+<th>재는 방법</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>좌우가 비슷한가</td>
+<td>벌어짐 비대칭: (오른발이 앞선 각도 − 왼발이 앞선 각도) ÷ 둘의 합. 0이면 대칭</td>
+<td>정상 걸음의 평균 ± 2 표준편차 (−0.50 ~ +0.42)</td>
+</tr>
+<tr>
+<td>크기가 충분한가</td>
+<td>두 각도의 합</td>
+<td>정상 걸음의 중앙값 76°</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>기준은 제가 모래주머니 없이 걸은 84걸음입니다.</strong> 걸음 크기는 키와 속도에 따라 달라서, 남의 평균보다 본인의 정상과 비교하는 편이 맞다고 봤습니다. 다만 정상 걸음도 좌우 차이가 꽤 커서, 균형 기준은 느슨한 편입니다.</p>
+<p>이 기준에 닿기 위해 정할 것은 두 가지, <strong>언제 미느냐</strong>와 <strong>얼마나 세게 미느냐</strong>입니다.</p>
+<h2 id="4-언제-밀어야-하나">4. 언제 밀어야 하나<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-언제-밀어야-하나" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>왼다리가 가장 뒤로 갔을 때 밀어야 앞으로 나가는 움직임을 도울 수 있습니다. 문제는 그 순간을 안정적으로 잡는 것이었습니다.</p>
+<p><strong>처음 방식은 실패했습니다.</strong> 왼 허벅지로 "지금 걸음의 몇 %인가"(보행 위상)를 추정해 50~78% 구간에서 밀었더니, 한 걸음 안에서 힘이 켜졌다 꺼졌습니다.</p>
 <p><img alt="위상 구간 방식과 사건 트리거 방식 비교" src=".././images/h10_trigger.png" /></p>
-<h2 id="원인은-잡음이-아니라-움직임이었다">원인은 잡음이 아니라 움직임이었다<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#원인은-잡음이-아니라-움직임이었다" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>원인 후보는 두 가지였습니다. 당시에는 움직임 문제로 보고 방식을 바꿨고, 실험이 끝난 뒤 원본 로그(1 kHz)로 그 판단을 다시 확인했습니다.</p>
+<p><strong>잡음 때문인지, 움직임 때문인지 나눠 봤습니다.</strong> 원인에 따라 고칠 곳이 다르기 때문입니다.</p>
 <div class="table-container"><table>
 <thead>
 <tr>
 <th>후보</th>
-<th>확인 결과</th>
+<th>원본 로그로 확인한 결과</th>
 <th>판단</th>
 </tr>
 </thead>
@@ -199,8 +276,7 @@ pre:hover > .expand-button {
 </tbody>
 </table></div>
 <p><img alt="다리에 무게를 달면 위상 추정이 흔들린다" src=".././images/h10_sig5_phase.png" /></p>
-<p>위상 추정은 크고 규칙적인 왕복 운동을 가정합니다. 무게를 달아 움직임이 작아지자 이 가정이 깨졌습니다.</p>
-<p>이 로그는 끊김을 겪던 당시가 아니라 최종 펌웨어로 측정한 것입니다. 같은 추정기의 약점은 확인했지만, 당시의 토크 끊김을 직접 잰 것은 아닙니다.</p>
+<p>이 로그는 최종 펌웨어로 측정한 것이라, 같은 추정기의 약점은 확인했지만 당시의 끊김을 직접 잰 것은 아닙니다.</p>
 <blockquote class="callout note is-collapsible is-collapsed" data-callout="note" data-callout-fold>
 <div class="callout-title"><div class="callout-icon"></div><div class="callout-title-inner"><p>필터를 자세히 확인한 과정</p></div><div class="fold-callout-icon"></div></div>
 <div class="callout-content"><div style="overflow:hidden;min-height:0;">
@@ -212,13 +288,7 @@ pre:hover > .expand-button {
 <p><img alt="차단 주파수에 따른 지연 비교" src=".././images/h10_sig4_choice.png" /></p>
 </div></div>
 </blockquote>
-<h2 id="해결-신호와-시작-방식을-바꿨다">해결: 신호와 시작 방식을 바꿨다<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#해결-신호와-시작-방식을-바꿨다" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<ul>
-<li><strong>신호:</strong> 왼다리 각도 대신 <strong>두 다리가 벌어진 각도</strong>를 씁니다. 6 kg에서 왼다리만 보면 17°지만, 벌어진 각도는 39°라 걸음을 구분하기 쉽습니다.</li>
-<li><strong>시작:</strong> 매 순간 위상을 보지 않고, <strong>두 다리가 가장 벌어지기 직전</strong> 한 번만 잡습니다.</li>
-<li><strong>길이:</strong> 보행 주기의 40%를 기본으로 하고, 비대칭이 클수록 길게 밉니다(최대 주기의 50%). 실제로는 3 kg에서 464 ms, 6 kg에서 506 ms였습니다.</li>
-<li><strong>세기:</strong> 최대 토크는 3 kg에서 6 Nm, 6 kg에서 10 Nm입니다.</li>
-</ul>
+<p><strong>그래서 신호와 시작 방식을 바꿨습니다.</strong> 왼다리 하나 대신 <strong>두 다리가 벌어진 각도</strong>를 보고, 가장 벌어지기 직전에 한 번만 밀기 시작합니다. 6 kg에서 왼다리만 보면 17°지만 벌어진 각도는 39°라 훨씬 잘 보입니다.</p>
 <p><img alt="두 다리 각도의 차이를 쓰면 같은 걸음이 더 크게 보인다" src=".././images/h10_sig6_split.png" /></p>
 <div class="table-container"><table>
 <thead>
@@ -235,32 +305,82 @@ pre:hover > .expand-button {
 <td>1.01회</td>
 </tr>
 <tr>
-<td>왼발이 가장 뒤로 간 순간과 보조 시작의 차이</td>
+<td>왼발이 가장 뒤로 간 순간과의 차이</td>
 <td>27 ms 늦음</td>
 <td>12 ms 빠름</td>
 </tr>
+<tr>
+<td>미는 시간 (기본은 주기의 40%, 비대칭이 크면 최대 50%)</td>
+<td>464 ms</td>
+<td>506 ms</td>
+</tr>
 </tbody>
 </table></div>
-<h2 id="실험과-결과">실험과 결과<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#실험과-결과" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
-<p>왼 발목에 3 kg 모래주머니를 0개, 1개, 2개 달고 복도를 4회 왕복했습니다. 메트로놈 82 BPM을 목표로 했지만 실제 속도는 달랐습니다(분당 0 kg 약 112걸음, 보조 OFF 약 95걸음, 보조 ON 약 108걸음).</p>
-<p><img alt="걷는 동안 왼발이 앞에 있던 시간" src=".././images/h10_resB.png" /></p>
-<p>두 다리가 앞뒤로 벌어지는 정도의 비대칭을 0(대칭) 기준의 지표 <code>split_asym</code>으로 나타냈습니다.</p>
+<h2 id="5-얼마나-세게-밀어야-하나">5. 얼마나 세게 밀어야 하나<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-얼마나-세게-밀어야-하나" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>3 kg에는 6 Nm, 6 kg에는 10 Nm을 줬습니다.</strong> 뇌졸중 환자에게 고관절 보조를 준 연구의 최대 토크가 6 Nm이었으니 <a href="#참고-문헌" class="internal alias">[3]</a>, 그와 같은 수준에서 약 1.7배까지 준 셈입니다.</p>
+<p><img alt="보조를 켜자 정상 균형 범위에 든 걸음은 3 kg에서 65%에서 95%, 6 kg에서 2%에서 91%로, 걸음 크기는 81%에서 96%, 51%에서 83%로 회복됐다" src=".././images/h10_recovery.png" /></p>
+<ul>
+<li><strong>3 kg에 6 Nm:</strong> 걸음의 95%가 정상 균형 범위에 들고, 크기도 정상의 96%입니다. <strong>이 조건에서는 충분했습니다.</strong></li>
+<li><strong>6 kg에 10 Nm:</strong> 균형은 91%까지 돌아왔지만, 크기는 정상의 83%입니다. <strong>균형에는 충분했고, 크기에는 모자랐습니다.</strong> 10 Nm은 펌웨어에 둔 안전 상한이라 그 이상은 시험하지 않았습니다.</li>
+</ul>
 <p><img alt="보조를 켜면 뒤로 치우쳤던 균형이 0 근처로 돌아온다" src=".././images/h10_resC.png" /></p>
+<p><strong>무게와 견주면 어느 정도일까요?</strong> 다리 길이를 0.8 m로 가정하면, 다리를 20° 앞으로 들 때 모래주머니가 고관절에 거는 힘은 3 kg에서 약 8 Nm, 6 kg에서 약 16 Nm입니다. 보조는 그 75%와 60% 정도였습니다. 사후에 해 본 대략적인 계산이지만, 6 kg에서 크기가 덜 돌아온 것과 방향이 맞습니다.</p>
+<p><strong>아직 답하지 못한 것은 최소 세기와 최적 세기입니다.</strong> 무게마다 한 가지 세기만 측정했기 때문입니다. 다음 실험에서는 같은 무게에서 2, 4, 6, 8, 10 Nm을 무작위 순서로 바꿔 가며, 두 기준을 모두 넘는 가장 약한 세기를 찾으려 합니다.</p>
+<h2 id="6-정말-보조-덕분인가">6. 정말 보조 덕분인가<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-정말-보조-덕분인가" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>보조가 아닌 다른 이유로 좋아졌을 가능성을 따져 봤습니다.</p>
+<div class="table-container"><table>
+<thead>
+<tr>
+<th>다른 설명</th>
+<th>확인한 것</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>빨리 걸어서 좋아졌다</td>
+<td>82 BPM을 목표로 했지만 OFF 95, ON 108걸음/분으로 달랐음. 걸음 시간을 회귀로 보정</td>
+<td>6 kg과 3 kg 재측정 모두 효과 유지</td>
+</tr>
+<tr>
+<td>몇 걸음만 우연히 좋았다</td>
+<td>걸음 하나하나의 분포 비교</td>
+<td>OFF와 ON이 거의 겹치지 않음 (Cliff δ = 0.99)</td>
+</tr>
+<tr>
+<td>좋은 측정만 골랐다</td>
+<td>3 kg 첫 측정은 보정 후 유의하지 않아 재측정</td>
+<td>숨기지 않고 기록. 측정마다 달라질 수 있음</td>
+</tr>
+<tr>
+<td>보조가 켜진 걸 알고 잘 걸었다</td>
+<td>확인하지 못함</td>
+<td><strong>남은 약점.</strong> 설계자 본인이 알고 걸었음</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="7-부작용은-없나">7. 부작용은 없나<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7-부작용은-없나" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>실험에서 확인한 것</strong></p>
 <ul>
-<li><strong>6 kg:</strong> +1.13 → −0.09. 정상 범위를 크게 벗어났다가 대칭 근처로 돌아왔습니다.</li>
-<li><strong>3 kg:</strong> +0.38 → −0.15. 다만 보조 OFF도 정상 범위의 가장자리 안쪽이었습니다.</li>
-<li><strong>오른다리:</strong> 6 kg에서 앞으로 나간 각도는 41°에서 29°로 줄었지만, 움직인 전체 범위는 29°에서 40°로 늘어 정상(약 42°)에 가까워졌습니다.</li>
+<li><strong>오른발이 덜 앞서게 됐습니다.</strong> 6 kg에서 41°가 29°로 줄어 정상(37°)보다 작습니다. 다만 오른다리가 움직인 전체 범위는 29°에서 40°로 늘었습니다.</li>
+<li><strong>조금 지나치게 밀었습니다.</strong> 비대칭이 0을 넘어 왼발이 약간 더 앞서는 쪽이 됐습니다(3 kg −0.15, 6 kg −0.09). 정상 범위 안이지만, 3 kg에서는 세기를 낮춰 볼 여지가 있습니다.</li>
+<li><strong>안전 기준에 닿은 걸음이 있었습니다.</strong> 허벅지가 35° 또는 250°/s를 넘으면 힘을 끊게 했습니다. 보조가 남아 있을 때 35°에 닿은 걸음은 3 kg에서 42번 중 3번, 6 kg에서 69번 중 7번이었고, 힘은 0.1초 안에 거의 0이 됐습니다.</li>
 </ul>
-<p><strong>속도 차이도 확인했습니다.</strong> 보조를 켜면 걸음이 빨라져 효과가 부풀려질 수 있습니다. 걸음 시간을 회귀로 보정해도 6 kg과 3 kg 재측정의 효과는 유지됐습니다. 3 kg 첫 측정은 보정 후 유의하지 않아, 그 사실을 기록하고 재측정본을 썼습니다.</p>
-<h2 id="한계와-다음-과제">한계와 다음 과제<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#한계와-다음-과제" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>확인하지 못한 것</strong></p>
 <ul>
-<li>참가자가 1명이고, 설계자 본인이 보조가 켜진 것을 알고 걸었습니다.</li>
-<li>걸음을 독립 표본으로 보고 검정했습니다.</li>
-<li><code>split_asym</code>은 보조 길이를 조절하는 데도 쓰여, 제어와 완전히 독립된 평가 지표가 아닙니다.</li>
-<li>모래주머니는 근육 긴장이나 감각 저하 같은 실제 편마비의 특징을 재현하지 못합니다.</li>
-<li>과제명에는 EMG가 있지만, 이번 제어와 분석에는 쓰지 않았습니다.</li>
-<li>다음에는 각속도를 자이로에서 직접 받아 안전 정지의 지연(약 64~75 ms)을 줄이려 합니다.</li>
+<li><strong>보조에 기대는 문제:</strong> 로봇이 도와주면 스스로 쓰는 힘이 줄어 회복에 불리할 수 있다는 지적이 있습니다. 그래서 필요한 만큼만 돕는 방식이 권해집니다 <a href="#참고-문헌" class="internal alias">[9]</a>. 근전도(EMG)를 재지 않아 이번에는 알 수 없습니다.</li>
+<li><strong>발끝 걸림과 넘어짐:</strong> 고관절을 밀어도 발끝은 들리지 않습니다. 발목 장비로는 발끝 높이가 3~5 cm 올라간 사례가 있어 <a href="#참고-문헌" class="internal alias">[4]</a>, 함께 써야 할 문제로 남겼습니다.</li>
 </ul>
+<h2 id="어디까지-말할-수-있나">어디까지 말할 수 있나<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#어디까지-말할-수-있나" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>말할 수 있는 것:</strong> 한 사람의 모사 보행에서, 왼다리만 제때 밀어 주면 좌우 균형이 정상 범위로 돌아온다.</p>
+<p><strong>아직 말할 수 없는 것</strong></p>
+<ul>
+<li>실제 환자에게도 같은 효과가 있는지. 모래주머니는 근육 긴장이나 감각 저하를 재현하지 못합니다.</li>
+<li>다른 사람에게도 같은 세기가 맞는지. 참가자가 1명이고, 걸음을 독립 표본으로 봤습니다.</li>
+<li>보조를 뺀 뒤에도 효과가 남는지. 선행 연구에서는 남지 않았습니다 <a href="#참고-문헌" class="internal alias">[5]</a>.</li>
+</ul>
+<p><code>split_asym</code>(벌어짐 비대칭)은 보조 길이를 조절하는 데도 쓰여, 제어와 완전히 독립된 평가 지표가 아니라는 점도 한계입니다.</p>
+<p><strong>다음 순서:</strong> 세기별 비교 → 보조 여부를 모르게 한 측정과 참가자 확대 → EMG로 스스로 쓰는 힘 확인</p>
 <h2 id="참고-문헌">참고 문헌<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#참고-문헌" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
 <ol>
 <li>Mehrholz J. et al. (2025). Electromechanical-assisted training for walking after stroke. <em>Cochrane Database of Systematic Reviews</em>, CD006185. <a href="https://pubmed.ncbi.nlm.nih.gov/40365867/" class="external">PubMed<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
@@ -270,6 +390,8 @@ pre:hover > .expand-button {
 <li>Yen S.-C., Schmit B. D., Wu M. (2015). Using swing resistance and assistance to improve gait symmetry in individuals post-stroke. <em>Human Movement Science</em>, 42, 212. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4508206/" class="external">PMC<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
 <li>Wu M. et al. (2014). Robotic resistance/assistance training improves locomotor function in individuals poststroke: a randomized controlled study. <em>Archives of Physical Medicine and Rehabilitation</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4076161/" class="external">PMC<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
 <li>Hsu C.-J. et al. (2017). Forced use of the paretic leg induced by a constraint force applied to the nonparetic leg in individuals poststroke during walking. <em>Neurorehabilitation and Neural Repair</em>, 31(12), 1042–1052. <a href="https://pubmed.ncbi.nlm.nih.gov/29145773/" class="external">PubMed<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
-</ol></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-0" aria-expanded="true"><h3>목차</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0" data-group="H10은-어떤-장비인가"><a href="#H10은-어떤-장비인가" data-for="H10은-어떤-장비인가">H10은 어떤 장비인가</a></li><li class="depth-0" data-group="풀려던-문제"><a href="#풀려던-문제" data-for="풀려던-문제">풀려던 문제</a></li><li class="depth-0" data-group="처음-방식은-실패했다"><a href="#처음-방식은-실패했다" data-for="처음-방식은-실패했다">처음 방식은 실패했다</a></li><li class="depth-0" data-group="원인은-잡음이-아니라-움직임이었다"><a href="#원인은-잡음이-아니라-움직임이었다" data-for="원인은-잡음이-아니라-움직임이었다">원인은 잡음이 아니라 움직임이었다</a></li><li class="depth-0" data-group="해결-신호와-시작-방식을-바꿨다"><a href="#해결-신호와-시작-방식을-바꿨다" data-for="해결-신호와-시작-방식을-바꿨다">해결: 신호와 시작 방식을 바꿨다</a></li><li class="depth-0" data-group="실험과-결과"><a href="#실험과-결과" data-for="실험과-결과">실험과 결과</a></li><li class="depth-0" data-group="한계와-다음-과제"><a href="#한계와-다음-과제" data-for="한계와-다음-과제">한계와 다음 과제</a></li><li class="depth-0" data-group="참고-문헌"><a href="#참고-문헌" data-for="참고-문헌">참고 문헌</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/geniecodelab">GitHub</a></li><li><a href="mailto:hsj4301@naver.com">Email</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+<li>Van Der Velde G., Laloyaux H., Ronsse R. (2025). Inducing asymmetric gait in healthy walkers: a review. <em>Frontiers in Rehabilitation Sciences</em>, 6. <a href="https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2025.1463382/full" class="external">Frontiers<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Marchal-Crespo L., Reinkensmeyer D. J. (2009). Review of control strategies for robotic movement training after neurologic injury. <em>Journal of NeuroEngineering and Rehabilitation</em>, 6, 20. <a href="https://link.springer.com/article/10.1186/1743-0003-6-20" class="external">Springer<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+</ol></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-0" aria-expanded="true"><h3>목차</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0" data-group="1-환자-없이-어떻게-확인했나"><a href="#1-환자-없이-어떻게-확인했나" data-for="1-환자-없이-어떻게-확인했나">1. 환자 없이 어떻게 확인했나</a></li><li class="depth-0" data-group="2-왜-저항이-아니라-보조인가"><a href="#2-왜-저항이-아니라-보조인가" data-for="2-왜-저항이-아니라-보조인가">2. 왜 저항이 아니라 보조인가</a></li><li class="depth-0" data-group="3-정상-걸음의-기준은-무엇인가"><a href="#3-정상-걸음의-기준은-무엇인가" data-for="3-정상-걸음의-기준은-무엇인가">3. 정상 걸음의 기준은 무엇인가</a></li><li class="depth-0" data-group="4-언제-밀어야-하나"><a href="#4-언제-밀어야-하나" data-for="4-언제-밀어야-하나">4. 언제 밀어야 하나</a></li><li class="depth-0" data-group="5-얼마나-세게-밀어야-하나"><a href="#5-얼마나-세게-밀어야-하나" data-for="5-얼마나-세게-밀어야-하나">5. 얼마나 세게 밀어야 하나</a></li><li class="depth-0" data-group="6-정말-보조-덕분인가"><a href="#6-정말-보조-덕분인가" data-for="6-정말-보조-덕분인가">6. 정말 보조 덕분인가</a></li><li class="depth-0" data-group="7-부작용은-없나"><a href="#7-부작용은-없나" data-for="7-부작용은-없나">7. 부작용은 없나</a></li><li class="depth-0" data-group="어디까지-말할-수-있나"><a href="#어디까지-말할-수-있나" data-for="어디까지-말할-수-있나">어디까지 말할 수 있나</a></li><li class="depth-0" data-group="참고-문헌"><a href="#참고-문헌" data-for="참고-문헌">참고 문헌</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/geniecodelab">GitHub</a></li><li><a href="mailto:hsj4301@naver.com">Email</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
 </script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
 </script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html>
