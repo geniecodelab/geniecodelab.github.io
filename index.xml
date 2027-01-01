@@ -6,6 +6,12 @@
       <description>최근 10 건 on HONG SEOKJIN</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>토이 가이드: 두 팀이 함께 쓰는 안내 로봇</title>
+    <link>https://geniecodelab.github.io/projects/toy-guide</link>
+    <guid>https://geniecodelab.github.io/projects/toy-guide</guid>
+    <description><![CDATA[ 손님을 테이블까지 안내하고 다시 숨는 로봇을 두 팀이 나눠 만든 ROS 2 시뮬레이션 프로젝트. 말이 목적지가 되는 과정, 점자 블록 보정이 실패한 이유, 제어권 인계 ]]></description>
+    <pubDate>Fri, 01 Jan 2027 07:30:00 GMT</pubDate>
+  </item><item>
     <title>H10 보행 보조 로봇 · 한쪽 다리 보조 제어</title>
     <link>https://geniecodelab.github.io/projects/h10-gait</link>
     <guid>https://geniecodelab.github.io/projects/h10-gait</guid>
