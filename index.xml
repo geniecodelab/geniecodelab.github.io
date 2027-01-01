@@ -6,10 +6,10 @@
       <description>최근 10 건 on HONG SEOKJIN</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>토이 가이드: 두 팀이 함께 쓰는 안내 로봇</title>
+    <title>토이 가이드: 로봇이 아는 위치와 실제 위치를 맞추기</title>
     <link>https://geniecodelab.github.io/projects/toy-guide</link>
     <guid>https://geniecodelab.github.io/projects/toy-guide</guid>
-    <description><![CDATA[ 손님을 테이블까지 안내하고 다시 숨는 로봇을 두 팀이 나눠 만든 ROS 2 시뮬레이션 프로젝트. 말이 목적지가 되는 과정, 점자 블록 보정이 실패한 이유, 실제 로봇에서 막힌 시작 위치, 그리고 다시 만들기 ]]></description>
+    <description><![CDATA[ 실제 로봇에서 실패한 안내 로봇 팀 프로젝트를 다시 만들며, 시작 위치와 바퀴 미끄러짐 때문에 벌어지는 위치 차이를 논문에서 찾은 방법으로 줄이고 측정한 기록 ]]></description>
     <pubDate>Fri, 01 Jan 2027 07:30:00 GMT</pubDate>
   </item><item>
     <title>H10 보행 보조 로봇 · 한쪽 다리 보조 제어</title>
